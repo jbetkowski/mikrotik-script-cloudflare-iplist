@@ -1,4 +1,4 @@
-# Generated on 2026-12-14 14:37:36 UTC
+# Generated on 2026-12-15 19:42:31 UTC
 /ip firewall address-list
 remove [find where list="cloudflare-ips" and comment="CF"]
 add list="cloudflare-ips" address="173.245.48.0/20" comment="CF"
