@@ -1,4 +1,4 @@
-# Generated on 2026-12-29 07:29:48 UTC
+# Generated on 2026-12-30 06:56:21 UTC
 /ipv6 firewall address-list
 remove [find where list="cloudflare-ips" and comment="CF"]
 add list="cloudflare-ips" address="2400:cb00::/32" comment="CF"
